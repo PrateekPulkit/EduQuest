@@ -1,0 +1,24 @@
+{
+  "name": "eduquest",
+  "version": "1.0.0",
+  "description": "EduQuest - Modern Educational Platform",
+  "main": "index.js",
+  "scripts": {
+    "backend": "npx json-server db.json --port 5000",
+    "frontend": "cd eduquest-frontend && npm run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "start": "npm run dev"
+  },
+  "keywords": [
+    "education",
+    "learning",
+    "courses"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "concurrently": "^9.1.2",
+    "json-server": "^1.0.0-beta.3"
+  }
+}

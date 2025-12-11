@@ -1,0 +1,898 @@
+{
+  "courses": [
+    {
+      "id": "2",
+      "title": "Python for Data Science & Machine Learning",
+      "slug": "python-data-science-machine-learning",
+      "description": "Comprehensive guide to Python programming for data analysis, visualization, and machine learning. Learn NumPy, Pandas, Matplotlib, Scikit-learn, and build predictive models.",
+      "shortDescription": "Master Python for data science and ML applications",
+      "thumbnail": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800",
+      "instructor": {
+        "id": "2",
+        "name": "Michael Chen",
+        "avatar": "https://i.pravatar.cc/150?img=12"
+      },
+      "category": "data-science",
+      "level": "intermediate",
+      "isFree": false,
+      "price": 79.99,
+      "duration": 45,
+      "rating": 4.9,
+      "reviewCount": 987,
+      "enrollmentCount": 4321,
+      "tags": [
+        "python",
+        "data-science",
+        "machine-learning",
+        "pandas"
+      ],
+      "isPublished": true,
+      "createdAt": "2024-02-10T09:00:00.000Z",
+      "updatedAt": "2024-11-18T16:45:00.000Z"
+    },
+    {
+      "title": "UI/UX Design Masterclass",
+      "slug": "ui-ux-design-masterclass",
+      "description": "Learn user interface and user experience design from industry experts. Master Figma, Adobe XD, design systems, wireframing, prototyping, and user research methodologies.",
+      "shortDescription": "Create stunning user interfaces and experiences",
+      "thumbnail": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800",
+      "instructor": {
+        "id": "3",
+        "name": "Aniket Jha"
+      },
+      "category": "design",
+      "level": "intermediate",
+      "isFree": false,
+      "price": 69.99,
+      "duration": 40,
+      "rating": 0,
+      "reviewCount": 0,
+      "enrollmentCount": 0,
+      "tags": [
+        "ui-design",
+        "ux-design",
+        "figma",
+        "prototyping"
+      ],
+      "isPublished": true,
+      "updatedAt": "2025-12-08T16:32:45.748Z",
+      "id": "3"
+    },
+    {
+      "id": "5",
+      "title": "Advanced React & Redux",
+      "slug": "advanced-react-redux",
+      "description": "Take your React skills to the next level. Master hooks, context API, Redux toolkit, performance optimization, testing with Jest, and scalable architecture patterns.",
+      "shortDescription": "Build enterprise-level React applications",
+      "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800",
+      "instructor": {
+        "id": "1",
+        "name": "Sarah Johnson",
+        "avatar": "https://i.pravatar.cc/150?img=5"
+      },
+      "category": "programming",
+      "level": "advanced",
+      "isFree": false,
+      "price": 99.99,
+      "duration": 42,
+      "rating": 4.9,
+      "reviewCount": 654,
+      "enrollmentCount": 2876,
+      "tags": [
+        "react",
+        "redux",
+        "javascript",
+        "advanced"
+      ],
+      "isPublished": true,
+      "createdAt": "2024-05-20T10:30:00.000Z",
+      "updatedAt": "2024-11-19T15:40:00.000Z"
+    },
+    {
+      "id": "6",
+      "title": "Digital Marketing Strategy 2024",
+      "slug": "digital-marketing-strategy-2024",
+      "description": "Master modern digital marketing including SEO, SEM, social media marketing, email campaigns, content strategy, and analytics. Grow your business online.",
+      "shortDescription": "Complete guide to digital marketing success",
+      "thumbnail": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800",
+      "instructor": {
+        "id": "4",
+        "name": "David Kim",
+        "avatar": "https://i.pravatar.cc/150?img=15"
+      },
+      "category": "business",
+      "level": "intermediate",
+      "isFree": true,
+      "price": 0,
+      "duration": 28,
+      "rating": 4.5,
+      "reviewCount": 892,
+      "enrollmentCount": 5234,
+      "tags": [
+        "marketing",
+        "seo",
+        "social-media",
+        "business"
+      ],
+      "isPublished": true,
+      "createdAt": "2024-06-08T09:00:00.000Z",
+      "updatedAt": "2024-11-21T11:25:00.000Z"
+    },
+    {
+      "id": "7",
+      "title": "AWS Cloud Practitioner Certification",
+      "slug": "aws-cloud-practitioner-certification",
+      "description": "Prepare for AWS Cloud Practitioner exam. Learn cloud computing fundamentals, AWS services, security, pricing, and best practices. Includes practice tests.",
+      "shortDescription": "Get AWS certified and launch your cloud career",
+      "thumbnail": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800",
+      "instructor": {
+        "id": "2",
+        "name": "Michael Chen",
+        "avatar": "https://i.pravatar.cc/150?img=12"
+      },
+      "category": "programming",
+      "level": "beginner",
+      "isFree": false,
+      "price": 64.99,
+      "duration": 35,
+      "rating": 4.8,
+      "reviewCount": 1089,
+      "enrollmentCount": 4567,
+      "tags": [
+        "aws",
+        "cloud",
+        "certification",
+        "devops"
+      ],
+      "isPublished": true,
+      "createdAt": "2024-07-15T10:00:00.000Z",
+      "updatedAt": "2024-11-17T14:30:00.000Z"
+    },
+    {
+      "id": "8",
+      "title": "Mobile App Development with Flutter",
+      "slug": "mobile-app-development-flutter",
+      "description": "Build beautiful native mobile apps for iOS and Android using Flutter and Dart. Learn widgets, state management, Firebase integration, and publish to app stores.",
+      "shortDescription": "Create cross-platform mobile apps with Flutter",
+      "thumbnail": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800",
+      "instructor": {
+        "id": "1",
+        "name": "Sarah Johnson",
+        "avatar": "https://i.pravatar.cc/150?img=5"
+      },
+      "category": "programming",
+      "level": "intermediate",
+      "isFree": false,
+      "price": 74.99,
+      "duration": 40,
+      "rating": 4.7,
+      "reviewCount": 743,
+      "enrollmentCount": 3298,
+      "tags": [
+        "flutter",
+        "mobile",
+        "dart",
+        "ios",
+        "android"
+      ],
+      "isPublished": true,
+      "createdAt": "2024-08-10T11:00:00.000Z",
+      "updatedAt": "2024-11-16T13:20:00.000Z"
+    },
+    {
+      "id": "10",
+      "title": "Cybersecurity Fundamentals",
+      "slug": "cybersecurity-fundamentals",
+      "description": "Understand cybersecurity basics, network security, cryptography, ethical hacking, and how to protect systems from threats. Includes hands-on labs.",
+      "shortDescription": "Learn to protect digital assets and systems",
+      "thumbnail": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800",
+      "instructor": {
+        "id": "2",
+        "name": "Michael Chen",
+        "avatar": "https://i.pravatar.cc/150?img=12"
+      },
+      "category": "cybersecurity",
+      "level": "beginner",
+      "isFree": true,
+      "price": 0,
+      "duration": 30,
+      "rating": 4.7,
+      "reviewCount": 934,
+      "enrollmentCount": 4123,
+      "tags": [
+        "cybersecurity",
+        "security",
+        "ethical-hacking",
+        "networking"
+      ],
+      "isPublished": true,
+      "createdAt": "2024-10-01T10:00:00.000Z",
+      "updatedAt": "2024-11-19T12:30:00.000Z"
+    },
+    {
+      "id": "11",
+      "title": "SQL & Database Design",
+      "slug": "sql-database-design",
+      "description": "Master SQL from basics to advanced queries. Learn database design, normalization, indexing, joins, transactions, and work with MySQL, PostgreSQL, and MongoDB.",
+      "shortDescription": "Become a database expert with SQL mastery",
+      "thumbnail": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=800",
+      "instructor": {
+        "id": "2",
+        "name": "Michael Chen",
+        "avatar": "https://i.pravatar.cc/150?img=12"
+      },
+      "category": "data-science",
+      "level": "intermediate",
+      "isFree": false,
+      "price": 54.99,
+      "duration": 32,
+      "rating": 4.8,
+      "reviewCount": 876,
+      "enrollmentCount": 3890,
+      "tags": [
+        "sql",
+        "database",
+        "mysql",
+        "postgresql"
+      ],
+      "isPublished": true,
+      "createdAt": "2024-10-15T09:00:00.000Z",
+      "updatedAt": "2024-11-18T15:00:00.000Z"
+    },
+    {
+      "id": "12",
+      "title": "Blockchain & Cryptocurrency Development",
+      "slug": "blockchain-cryptocurrency-development",
+      "description": "Build decentralized applications (DApps) on Ethereum. Learn Solidity, smart contracts, Web3.js, NFTs, DeFi protocols, and blockchain architecture.",
+      "shortDescription": "Enter the world of blockchain development",
+      "thumbnail": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=800",
+      "instructor": {
+        "id": "1",
+        "name": "Sarah Johnson",
+        "avatar": "https://i.pravatar.cc/150?img=5"
+      },
+      "category": "programming",
+      "level": "advanced",
+      "isFree": false,
+      "price": 129.99,
+      "duration": 48,
+      "rating": 4.6,
+      "reviewCount": 432,
+      "enrollmentCount": 1987,
+      "tags": [
+        "blockchain",
+        "cryptocurrency",
+        "solidity",
+        "ethereum",
+        "web3"
+      ],
+      "isPublished": true,
+      "createdAt": "2024-10-20T11:00:00.000Z",
+      "updatedAt": "2024-11-17T16:20:00.000Z"
+    },
+    {
+      "id": "13",
+      "title": "Business Analytics with Excel & Power BI",
+      "slug": "business-analytics-excel-power-bi",
+      "description": "Transform data into insights using Excel and Power BI. Learn data visualization, dashboards, pivot tables, DAX formulas, and business intelligence techniques.",
+      "shortDescription": "Make data-driven business decisions",
+      "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800",
+      "instructor": {
+        "id": "4",
+        "name": "David Kim",
+        "avatar": "https://i.pravatar.cc/150?img=15"
+      },
+      "category": "business",
+      "level": "beginner",
+      "isFree": false,
+      "price": 49.99,
+      "duration": 26,
+      "rating": 4.5,
+      "reviewCount": 1234,
+      "enrollmentCount": 5432,
+      "tags": [
+        "excel",
+        "power-bi",
+        "analytics",
+        "business-intelligence"
+      ],
+      "isPublished": true,
+      "createdAt": "2024-11-01T09:30:00.000Z",
+      "updatedAt": "2024-11-21T14:00:00.000Z"
+    },
+    {
+      "id": "14",
+      "title": "DevOps Engineering - Docker & Kubernetes",
+      "slug": "devops-docker-kubernetes",
+      "description": "Master DevOps practices with Docker containers, Kubernetes orchestration, CI/CD pipelines, Jenkins, GitLab, monitoring, and cloud deployment strategies.",
+      "shortDescription": "Automate deployment and scale applications",
+      "thumbnail": "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800",
+      "instructor": {
+        "id": "2",
+        "name": "Michael Chen",
+        "avatar": "https://i.pravatar.cc/150?img=12"
+      },
+      "category": "programming",
+      "level": "advanced",
+      "isFree": false,
+      "price": 94.99,
+      "duration": 44,
+      "rating": 4.9,
+      "reviewCount": 567,
+      "enrollmentCount": 2543,
+      "tags": [
+        "devops",
+        "docker",
+        "kubernetes",
+        "ci-cd",
+        "automation"
+      ],
+      "isPublished": true,
+      "createdAt": "2024-11-10T10:00:00.000Z",
+      "updatedAt": "2024-11-22T17:30:00.000Z"
+    },
+    {
+      "id": "15",
+      "title": "Video Editing Mastery - Premiere Pro",
+      "slug": "video-editing-premiere-pro",
+      "description": "Create professional videos with Adobe Premiere Pro. Learn cutting, transitions, color grading, audio editing, effects, and export optimization for YouTube and social media.",
+      "shortDescription": "Edit stunning videos like a professional",
+      "thumbnail": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800",
+      "instructor": {
+        "id": "3",
+        "name": "Emma Rodriguez",
+        "avatar": "https://i.pravatar.cc/150?img=9"
+      },
+      "category": "design",
+      "level": "intermediate",
+      "isFree": false,
+      "price": 59.99,
+      "duration": 34,
+      "rating": 4.7,
+      "reviewCount": 891,
+      "enrollmentCount": 3765,
+      "tags": [
+        "video-editing",
+        "premiere-pro",
+        "content-creation",
+        "youtube"
+      ],
+      "isPublished": true,
+      "createdAt": "2024-11-15T11:30:00.000Z",
+      "updatedAt": "2024-11-23T13:45:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "demo@eduquest.com",
+      "password": "demo123",
+      "name": "Demo Student",
+      "role": "student",
+      "avatar": "https://i.pravatar.cc/150?img=68",
+      "enrolledCourses": [],
+      "createdAt": "2024-11-01T08:00:00.000Z",
+      "updatedAt": "2024-11-28T18:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "email": "admin@eduquest.com",
+      "password": "admin123",
+      "name": "Admin User",
+      "role": "admin",
+      "avatar": "https://i.pravatar.cc/150?img=33",
+      "enrolledCourses": [],
+      "createdAt": "2024-11-01T08:00:00.000Z",
+      "updatedAt": "2024-11-28T18:00:00.000Z"
+    },
+    {
+      "name": "abhishek",
+      "email": "abhishek481828@gmail.com",
+      "password": "aaaaaa",
+      "role": "student",
+      "avatar": "https://i.pravatar.cc/150?img=31",
+      "enrolledCourses": [],
+      "createdAt": "2025-11-28T17:03:30.426Z",
+      "updatedAt": "2025-11-28T17:03:30.427Z",
+      "id": "utYhUfu"
+    },
+    {
+      "name": "abhishek",
+      "email": "abhishek481828@gmail.com",
+      "password": "aaaaaa",
+      "role": "student",
+      "avatar": "https://i.pravatar.cc/150?img=32",
+      "enrolledCourses": [],
+      "createdAt": "2025-11-28T17:03:34.442Z",
+      "updatedAt": "2025-11-28T17:03:34.442Z",
+      "id": "MGMMij-"
+    },
+    {
+      "name": "abhishek",
+      "email": "abhishek481828@gmail.com",
+      "password": "aaaaaa",
+      "role": "student",
+      "avatar": "https://i.pravatar.cc/150?img=58",
+      "enrolledCourses": [],
+      "createdAt": "2025-11-28T17:03:35.226Z",
+      "updatedAt": "2025-11-28T17:03:35.226Z",
+      "id": "ZIVJkdu"
+    },
+    {
+      "id": "3d25",
+      "name": "aniket",
+      "email": "aniket123@gmail.com",
+      "password": "aaaaaa",
+      "role": "student",
+      "avatar": "https://i.pravatar.cc/150?img=51",
+      "enrolledCourses": [],
+      "createdAt": "2025-12-01T18:46:02.885Z",
+      "updatedAt": "2025-12-01T18:46:02.885Z"
+    },
+    {
+      "id": "5e8c",
+      "name": "Test User",
+      "email": "testuser@example.com",
+      "password": "password123",
+      "role": "student",
+      "avatar": "https://i.pravatar.cc/150?img=4",
+      "enrolledCourses": [],
+      "createdAt": "2025-12-03T02:48:57.080Z",
+      "updatedAt": "2025-12-03T02:48:57.081Z"
+    },
+    {
+      "id": "55b1",
+      "name": "user1",
+      "email": "user1@eduquest.com",
+      "password": "pwd1234",
+      "role": "student",
+      "avatar": "https://i.pravatar.cc/150?img=37",
+      "enrolledCourses": [],
+      "createdAt": "2025-12-03T02:52:08.983Z",
+      "updatedAt": "2025-12-03T02:52:08.984Z"
+    }
+  ],
+  "enrollments": [
+    {
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-28T18:29:13.176Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "1"
+    },
+    {
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-28T18:42:22.654Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "2"
+    },
+    {
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-28T18:42:39.905Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "3"
+    },
+    {
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-28T18:43:05.639Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "4"
+    },
+    {
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-28T18:46:38.626Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "5"
+    },
+    {
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-28T18:52:59.879Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "6"
+    },
+    {
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-28T18:53:38.054Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "7"
+    },
+    {
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-28T19:01:12.191Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "8"
+    },
+    {
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-28T19:01:37.091Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "9"
+    },
+    {
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-28T19:03:27.793Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "10"
+    },
+    {
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-28T19:05:38.307Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "11"
+    },
+    {
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-28T19:07:11.371Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "12"
+    },
+    {
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-28T19:15:59.082Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "13"
+    },
+    {
+      "userId": "utYhUfu",
+      "courseId": "6",
+      "enrolledAt": "2025-11-28T19:16:12.726Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0,
+      "id": "14"
+    },
+    {
+      "id": "8647",
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-29T05:15:35.888Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0
+    },
+    {
+      "id": "3ffb",
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-29T05:18:19.403Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0
+    },
+    {
+      "id": "0ca3",
+      "userId": "utYhUfu",
+      "courseId": null,
+      "enrolledAt": "2025-11-29T05:20:03.465Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0
+    },
+    {
+      "id": "8bd0",
+      "userId": "1",
+      "courseId": null,
+      "enrolledAt": "2025-11-29T14:32:29.478Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "paid",
+      "paymentAmount": 89.99
+    },
+    {
+      "id": "e9ca",
+      "userId": "1",
+      "courseId": null,
+      "enrolledAt": "2025-11-29T14:32:52.930Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "paid",
+      "paymentAmount": 89.99
+    },
+    {
+      "id": "ae8b",
+      "userId": "1",
+      "courseId": null,
+      "enrolledAt": "2025-11-29T14:34:49.518Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0
+    },
+    {
+      "id": "8c50",
+      "userId": "1",
+      "courseId": "8",
+      "enrolledAt": "2025-11-29T14:35:11.272Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "paid",
+      "paymentAmount": 74.99
+    },
+    {
+      "id": "547f",
+      "userId": "1",
+      "courseId": null,
+      "enrolledAt": "2025-12-01T16:53:18.716Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "paid",
+      "paymentAmount": 89.99
+    },
+    {
+      "id": "a090",
+      "userId": "2",
+      "courseId": "6",
+      "enrolledAt": "2025-12-06T03:58:15.209Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0
+    },
+    {
+      "id": "5dbf",
+      "userId": "55b1",
+      "courseId": "2",
+      "enrolledAt": "2025-12-08T16:26:44.738Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "paid",
+      "paymentAmount": 79.99
+    },
+    {
+      "id": "6508",
+      "userId": "55b1",
+      "courseId": "6",
+      "enrolledAt": "2025-12-08T16:28:32.048Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "free",
+      "paymentAmount": 0
+    },
+    {
+      "id": "2aa6",
+      "userId": "55b1",
+      "courseId": "3",
+      "enrolledAt": "2025-12-08T16:29:10.829Z",
+      "progress": 0,
+      "completed": false,
+      "paymentStatus": "paid",
+      "paymentAmount": 69.99
+    }
+  ],
+  "blog": [
+    {
+      "id": "1",
+      "title": "Welcome to EduQuest: Your Journey Begins Here",
+      "slug": "welcome-to-eduquest",
+      "excerpt": "We are thrilled to announce the launch of EduQuest, a modern educational platform designed to empower learners worldwide.",
+      "content": "<p>Welcome to EduQuest! Our mission is to make high-quality education accessible to everyone. Whether you are looking to start a new career in technology, upgrade your skills, or just learn something new, we have the right courses for you.</p><h2>Why EduQuest?</h2><p>We believe in learning by doing. Our courses are project-based, ensuring you gain practical experience that employers value.</p><h2>What We Offer</h2><ul><li>Expert-led courses</li><li>Interactive coding environments</li><li>Community support</li></ul><p>Join us today and start your quest for knowledge!</p>",
+      "image": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800",
+      "author": {
+        "name": "Sarah Johnson",
+        "avatar": "https://i.pravatar.cc/150?img=5"
+      },
+      "category": "Platform News",
+      "readTime": "3 min read",
+      "createdAt": "2024-11-28T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Student Success Stories: From Beginner to Pro",
+      "slug": "student-success-stories",
+      "excerpt": "Meet Alex, a former graphic designer who transitioned to a Full Stack Developer role after completing our bootcamp.",
+      "content": "<p>At EduQuest, our students' success is our success. Today, we are sharing the inspiring journey of Alex.</p><h2>The Challenge</h2><p>Alex wanted to switch careers but didn't know where to start. He had no prior coding experience.</p><h2>The Solution</h2><p>He enrolled in our 'Complete Web Development Bootcamp'. Through dedication and our structured curriculum, he mastered HTML, CSS, JavaScript, and React.</p><h2>The Result</h2><p>Alex is now working as a Junior Developer at a top tech firm. 'EduQuest changed my life,' says Alex.</p>",
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800",
+      "author": {
+        "name": "Michael Chen",
+        "avatar": "https://i.pravatar.cc/150?img=12"
+      },
+      "category": "Success Stories",
+      "readTime": "5 min read",
+      "createdAt": "2024-11-25T14:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "New Feature Update: Dark Mode is Here!",
+      "slug": "new-feature-dark-mode",
+      "excerpt": "You asked, we listened. EduQuest now supports Dark Mode for a comfortable learning experience at any time of day.",
+      "content": "<p>We are excited to roll out one of our most requested features: Dark Mode!</p><h2>Easy on the Eyes</h2><p>Dark Mode reduces eye strain, especially during those late-night study sessions.</p><h2>How to Enable It</h2><p>Simply click the toggle button in the navigation bar to switch between light and dark themes. Your preference will be saved for your next visit.</p><p>Stay tuned for more updates coming soon!</p>",
+      "image": "https://images.unsplash.com/photo-1555421689-491a97ff2040?w=800",
+      "author": {
+        "name": "Emily Davis",
+        "avatar": "https://i.pravatar.cc/150?img=9"
+      },
+      "category": "Product Update",
+      "readTime": "2 min read",
+      "createdAt": "2024-11-20T09:15:00.000Z"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "1",
+      "name": "Alex Johnson",
+      "email": "alex@example.com",
+      "role": "Web Developer",
+      "rating": 5,
+      "content": "This course completely changed my career path. The instructor explained complex concepts in a very easy-to-understand way. Highly recommended!",
+      "userId": "1"
+    },
+    {
+      "id": "2",
+      "name": "James Wilson",
+      "email": "james@example.com",
+      "role": "Data Analyst",
+      "rating": 4,
+      "content": "Great content and very structured. The exercises were challenging but rewarding. I feel much more confident in my skills now.",
+      "userId": "3"
+    },
+    {
+      "id": "3",
+      "name": "Sarah Lee",
+      "email": "sarah@example.com",
+      "role": "Student",
+      "rating": 5,
+      "content": "I love the community support. Whenever I got stuck, there was always someone to help. The course material is top-notch.",
+      "userId": "4"
+    },
+    {
+      "id": "c004",
+      "name": "Prateek Pulkit 2",
+      "email": "demo@demo.com",
+      "role": "Student",
+      "rating": 5,
+      "content": "Testimonial......",
+      "userId": "1"
+    },
+    {
+      "id": "2a2e",
+      "name": "Prateek",
+      "email": "prateek@gmail.com",
+      "role": "Student",
+      "rating": 5,
+      "content": "Testimonial..........",
+      "userId": "55b1"
+    }
+  ],
+  "team": [
+    {
+      "id": "1",
+      "name": "Prateek Pulkit",
+      "role": "Lead Instructor",
+      "company": "EduQuest",
+      "bio": "Expert in Web Development with 10+ years of experience.",
+      "image": "https://t4.ftcdn.net/jpg/02/44/43/69/360_F_244436923_vkMe10KKKiw5bjhZeRDT05moxWcPpdmb.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Abhishek Das",
+      "role": "Senior Developer",
+      "company": "EduQuest",
+      "bio": "Specializes in Data Science and Machine Learning algorithms.",
+      "image": "https://www.shutterstock.com/image-vector/vector-design-avatar-dummy-sign-600nw-1290556063.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Aniket Jha",
+      "role": "UX/UI Designer",
+      "company": "EduQuest",
+      "bio": "Passionate about creating intuitive and beautiful user interfaces.",
+      "image": "https://media.istockphoto.com/id/1337911282/vector/man-profile-avatar-silhouette-front-view-of-an-anonymous-male-person-face.jpg?s=612x612&w=0&k=20&c=qBzUSk66rViQiBLvOHeflYR1PCvPm6WuLFJ7MP5J2ek="
+    }
+  ],
+  "pricing": [
+    {
+      "id": "1",
+      "name": "Basic",
+      "price": 0,
+      "billingPeriod": "forever",
+      "isPopular": false,
+      "features": [
+        "Access to free courses",
+        "Community support",
+        "Basic progress tracking",
+        "Mobile app access"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Pro",
+      "price": 29,
+      "billingPeriod": "month",
+      "isPopular": true,
+      "features": [
+        "Access to all courses",
+        "Priority support",
+        "Advanced progress tracking",
+        "Certificate of completion",
+        "Downloadable resources",
+        "No ads"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Enterprise",
+      "price": 99,
+      "billingPeriod": "month",
+      "isPopular": false,
+      "features": [
+        "All Pro features",
+        "Dedicated account manager",
+        "Custom learning paths",
+        "Team analytics dashboard",
+        "SSO integration",
+        "API access"
+      ]
+    }
+  ],
+  "contact": [
+    {
+      "id": "7c7e",
+      "name": "abhishke",
+      "email": "abhishek@gmail.com",
+      "subject": "hello",
+      "message": "hellohello"
+    },
+    {
+      "id": "ca73",
+      "name": "Abhishek Das",
+      "email": "abishek481828@gmail.com",
+      "subject": "dddddddddddddddddddddddddddd",
+      "message": "ddddddddddddddddddddddddddddddddddddddddd"
+    }
+  ]
+}
